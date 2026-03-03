@@ -9,6 +9,8 @@ class Planet:
         self.planet_type = planet_type
         self.star = star
 
-    
+    def orbit(self):
+        return f'{self.name} is orbiting around {self.star}...'
+
 p1 = Planet("Earth","terrestrial","Sun")
-print(p1.name)
+print(p1.orbit())
